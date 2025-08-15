@@ -1,0 +1,10 @@
+/* Hide Shorts shelf */
+ytd-rich-shelf-renderer:has(a[href^="/shorts"]) {
+  display: none !important;
+}
+
+/* Hide Shorts icon in sidebar (both mini and expanded) */
+ytd-mini-guide-entry-renderer a[title="Shorts"],
+ytd-guide-entry-renderer a[title="Shorts"] {
+  display: none !important;
+}
